@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Solicite gestão e estrutura digital. Envie seu pedido direto para o WhatsApp com mensagem automática."/>
+  <title>NEXVANT — Pedido & Contacto</title>
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Background FX -->
+  <div class="bg">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="grid"></div>
+    <div class="noise"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logoMark" aria-hidden="true"></div>
+      <div class="brandText">
+        <div class="brandName">NEXVANT</div>
+        <div class="brandTag">Gestão Digital • Funis • Criativos</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#pedido">Fazer Pedido</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="ctaSmall" href="#pedido">Começar</a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="heroLeft">
+        <div class="pill">
+          <span class="dot"></span>
+          2026: negócios sem digital perdem dinheiro.
+        </div>
+
+        <h1>
+          Transforme atenção em <span class="grad">vendas</span> — com um sistema real.
+        </h1>
+
+        <p class="sub">
+          Preencha o pedido em 60 segundos. O site abre o seu WhatsApp Business
+          com a mensagem pronta para enviar. Sem complicação.
+        </p>
+
+        <div class="heroStats">
+          <div class="stat">
+            <div class="statNum">+24/7</div>
+            <div class="statTxt">Presença digital</div>
+          </div>
+          <div class="stat">
+            <div class="statNum">+Funil</div>
+            <div class="statTxt">Estrutura de conversão</div>
+          </div>
+          <div class="stat">
+            <div class="statNum">+Criativo</div>
+            <div class="statTxt">Edição dinâmica</div>
+          </div>
+        </div>
+
+        <div class="heroBtns">
+          <a class="btn primary" href="#pedido">Fazer pedido no WhatsApp</a>
+          <button class="btn ghost" id="demoFill" type="button">Auto-preencher (demo)</button>
+        </div>
+
+        <div class="trust">
+          <span class="shield" aria-hidden="true">🛡️</span>
+          Seus dados ficam no seu dispositivo — enviamos só quando você clicar.
+        </div>
+      </div>
+
+      <div class="heroRight">
+        <div class="cardPreview">
+          <div class="cardTop">
+            <div class="chip">WhatsApp Message</div>
+            <div class="pulse" aria-hidden="true"></div>
+          </div>
+          <div class="cardBody">
+            <div class="line l1"></div>
+            <div class="line l2"></div>
+            <div class="line l3"></div>
+            <div class="line l4"></div>
+            <div class="line l5"></div>
+          </div>
+          <div class="cardBottom">
+            <div class="miniBtn"></div>
+            <div class="miniBtn"></div>
+          </div>
+        </div>
+
+        <div class="floatingNote">
+          <div class="noteTitle">Dica</div>
+          <div class="noteText">Quanto mais detalhes, mais rápido fechamos a solução.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pedido" class="panel">
+      <div class="panelHead">
+        <h2>Fazer pedido</h2>
+        <p>Preencha e clique em <b>Abrir WhatsApp Business</b> para enviar automaticamente.</p>
+      </div>
+
+      <form class="form" id="leadForm" novalidate>
+        <div class="grid2">
+          <div class="field">
+            <label for="nome">Seu nome <span class="req">*</span></label>
+            <input id="nome" name="nome" type="text" placeholder="Ex: João Tule" autocomplete="name" required />
+            <small class="hint">Como prefere ser chamado?</small>
+          </div>
+
+          <div class="field">
+            <label for="whats">Seu WhatsApp <span class="req">*</span></label>
+            <input id="whats" name="whats" type="tel" placeholder="Ex: +258 84 123 4567" autocomplete="tel" required />
+            <small class="hint">Para contato rápido (com código do país).</small>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label for="empresa">Empresa / Projeto</label>
+            <input id="empresa" name="empresa" type="text" placeholder="Ex: Loja X / Marca Y / Projeto Z" />
+            <small class="hint">Se ainda não tem, escreva “pessoal”.</small>
+          </div>
+
+          <div class="field">
+            <label for="cidade">Cidade (Moçambique)</label>
+            <input id="cidade" name="cidade" type="text" placeholder="Ex: Matola, Maputo, Beira..." />
+            <small class="hint">Ajuda na estratégia local/global.</small>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label for="servico">Serviço desejado <span class="req">*</span></label>
+            <select id="servico" name="servico" required>
+              <option value="" selected disabled>Escolher…</option>
+              <option>Gestão de Redes Sociais</option>
+              <option>Funil + Página de Alta Conversão</option>
+              <option>Criativos (Edição Insana)</option>
+              <option>Meta Ads (Campanhas)</option>
+              <option>Pack Completo (Tudo acima)</option>
+            </select>
+            <small class="hint">Escolha o foco principal.</small>
+          </div>
+
+          <div class="field">
+            <label for="objetivo">Objetivo principal <span class="req">*</span></label>
+            <select id="objetivo" name="objetivo" required>
+              <option value="" selected disabled>Escolher…</option>
+              <option>Vender mais (conversão)</option>
+              <option>Atrair seguidores (crescimento)</option>
+              <option>Leads no WhatsApp</option>
+              <option>Autoridade / Marca</option>
+              <option>Lanço um produto/serviço</option>
+            </select>
+            <small class="hint">O que precisa acontecer “na prática”.</small>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label for="orcamento">Orçamento estimado</label>
+            <select id="orcamento" name="orcamento">
+              <option value="" selected>Não sei / Prefiro falar</option>
+              <option>Até 2.000 MZN</option>
+              <option>2.000–5.000 MZN</option>
+              <option>5.000–15.000 MZN</option>
+              <option>15.000+ MZN</option>
+            </select>
+            <small class="hint">Ajuda a propor a solução certa.</small>
+          </div>
+
+          <div class="field">
+            <label for="prazo">Prazo desejado</label>
+            <select id="prazo" name="prazo">
+              <option value="" selected>Sem urgência</option>
+              <option>Hoje / Urgente</option>
+              <option>Dentro de 3 dias</option>
+              <option>Dentro de 7 dias</option>
+              <option>Dentro de 14 dias</option>
+            </select>
+            <small class="hint">Quando quer ver isso no ar.</small>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="detalhes">Explique o que deseja <span class="req">*</span></label>
+          <textarea id="detalhes" name="detalhes" rows="6" placeholder="Escreva tudo: o que vende, público-alvo, links, referências, problema atual, etc." required></textarea>
+          <small class="hint">Ex: “Quero funil + 3 criativos estilo X + captar leads para WhatsApp”.</small>
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label for="links">Links (Instagram/Site/Drive)</label>
+            <input id="links" name="links" type="text" placeholder="Cole aqui links úteis" />
+            <small class="hint">Pode ser vários links separados por espaço.</small>
+          </div>
+
+          <div class="field">
+            <label for="preferencia">Preferência de contato</label>
+            <select id="preferencia" name="preferencia">
+              <option value="" selected>WhatsApp</option>
+              <option>Chamada</option>
+              <option>Mensagem de voz</option>
+              <option>Email</option>
+            </select>
+            <small class="hint">Como quer que a Nexvant responda.</small>
+          </div>
+        </div>
+
+        <div class="formActions">
+          <button type="button" class="btn ghost" id="saveDraft">Guardar rascunho</button>
+          <button type="button" class="btn ghost" id="clearDraft">Limpar</button>
+          <button type="submit" class="btn primary" id="openWA">
+            Abrir WhatsApp Business
+            <span class="arrow">→</span>
+          </button>
+        </div>
+
+        <div class="formMeta">
+          <div class="metaItem">
+            <span class="k">Resposta:</span> <span class="v">até 24h</span>
+          </div>
+          <div class="metaItem">
+            <span class="k">Método:</span> <span class="v">Mensagem pronta + revisão</span>
+          </div>
+          <div class="metaItem">
+            <span class="k">Local:</span> <span class="v">Moçambique / Global</span>
+          </div>
+        </div>
+
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="servicos" class="panel">
+      <div class="panelHead">
+        <h2>O que a Nexvant entrega</h2>
+        <p>Serviços pensados para vender (não só “postar”).</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Gestão de Redes</h3>
+          <p>Calendário, posicionamento, copies, consistência e direção criativa.</p>
+          <div class="tagRow">
+            <span class="tag">Estratégia</span><span class="tag">Conteúdo</span><span class="tag">Crescimento</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Funil & Landing</h3>
+          <p>Página de alta conversão + estrutura para transformar cliques em leads.</p>
+          <div class="tagRow">
+            <span class="tag">Conversão</span><span class="tag">Oferta</span><span class="tag">Copy</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Criativos Insanos</h3>
+          <p>Vídeos curtos com edição dinâmica para parar o feed e gerar desejo.</p>
+          <div class="tagRow">
+            <span class="tag">Reels</span><span class="tag">Shorts</span><span class="tag">CapCut</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="panel">
+      <div class="panelHead">
+        <h2>FAQ</h2>
+        <p>Respostas rápidas para dúvidas comuns.</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Isso abre mesmo o WhatsApp com a mensagem pronta?</summary>
+          <p>Sim. Usamos o link <b>wa.me</b> com o texto codificado. Você só clica em enviar.</p>
+        </details>
+        <details>
+          <summary>Funciona no celular e no PC?</summary>
+          <p>Sim. No PC, abre WhatsApp Web (se tiver sessão). No celular, abre o app.</p>
+        </details>
+        <details>
+          <summary>Meus dados ficam guardados onde?</summary>
+          <p>Opcional: você pode guardar rascunho no seu navegador (localStorage). Nada vai para servidor.</p>
+        </details>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footLeft">
+        <div class="brandMini">
+          <div class="logoMark sm" aria-hidden="true"></div>
+          <div>
+            <div class="brandName">NEXVANT</div>
+            <div class="brandTag">Digital com sistema • Não com sorte</div>
+          </div>
+        </div>
+        <div class="copy">© <span id="year"></span> Nexvant. Todos os direitos reservados.</div>
+      </div>
+
+      <div class="footRight">
+        <a href="#pedido">Fazer Pedido</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
